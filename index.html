@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bảo Vệ Môi Trường | Green Future</title>
+    <meta
+      name="description"
+      content="Trang web tuyên truyền, nâng cao nhận thức và kêu gọi hành động bảo vệ môi trường."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Green Future</h1>
+      <p>Chung tay hành động vì một Trái Đất xanh – sạch – bền vững</p>
+      <a href="#detector">Phân loại rác thải</a>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#issues">Vấn đề</a></li>
+        <li><a href="#actions">Hành động</a></li>
+        <li><a href="#detector">Phân loại</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+        <li><a href="#join">Tham gia</a></li>
+      </ul>
+    </nav>
+
+    <section id="about" class="fade-in">
+      <h2>Vì sao cần bảo vệ môi trường?</h2>
+      <p>
+        Môi trường đang bị đe dọa nghiêm trọng bởi ô nhiễm, biến đổi khí hậu và
+        khai thác quá mức tài nguyên. Bảo vệ môi trường không chỉ là trách nhiệm
+        của chính phủ mà là nghĩa vụ của mỗi cá nhân.
+      </p>
+    </section>
+
+    <section id="slideshow" class="slideshow fade-in">
+      <h2>Ảnh minh họa</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="container">
+        <div class="slides fade">
+          <img src="img/slide.jpg" alt="" />
+          <div class="text">Caption</div>
+        </div>
+        <div class="slides fade">
+          <img src="img/slide2.jpg" alt="" />
+          <div class="text">Caption</div>
+        </div>
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+      </div>
+      <div style="text-align: center">
+        <div class="dot" onclick="currentSlide(1)"></div>
+        <div class="dot" onclick="currentSlide(2)"></div>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="issues" class="fade-in">
+      <h2>Những vấn đề nổi bật</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Ô nhiễm không khí</h3>
+          <p>
+            Khí thải từ giao thông và công nghiệp gây ảnh hưởng nghiêm trọng đến
+            sức khỏe con người.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Rác thải nhựa</h3>
+          <p>
+            Hàng triệu tấn nhựa thải ra đại dương mỗi năm, phá hủy hệ sinh thái.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Biến đổi khí hậu</h3>
+          <p>
+            Nhiệt độ toàn cầu tăng dẫn đến thiên tai, nước biển dâng và mất đa
+            dạng sinh học.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="actions" class="fade-in">
+      <h2>Bạn có thể làm gì?</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Giảm rác thải</h3>
+          <p>Hạn chế đồ nhựa dùng một lần, tái chế và tái sử dụng.</p>
+        </div>
+        <div class="card">
+          <h3>Tiết kiệm năng lượng</h3>
+          <p>Tắt thiết bị khi không sử dụng, ưu tiên năng lượng tái tạo.</p>
+        </div>
+        <div class="card">
+          <h3>Lan tỏa nhận thức</h3>
+          <p>Chia sẻ kiến thức và truyền cảm hứng cho cộng đồng xung quanh.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="detector" class="container fade-in">
+      <h2>Phân loại rác thải bằng AI</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="upload-box" id="uploadBox">
+            <input type="file" id="imageInput" accept="image/*" hidden />
+            <p>
+              Kéo & thả ảnh rác vào đây<br />hoặc <span>chọn từ thiết bị</span>
+            </p>
+          </div>
+
+          <img id="preview" />
+
+          <!-- <button id="capture">Chụp ảnh</button> -->
+          <button id="detectBtn">Phân loại</button>
+
+          <div class="result" id="result"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+      <h2>Liên hệ</h2>
+      <div class="grid">
+        <div class="card">
+          <p>Email: <a href="mailto:email@example.com">email@example.com</a></p>
+          <p>Điện thoại: <a href="mailto:tel:+84333333333">+84333333333</a></p>
+        </div>
+      </div>
+    </section>
+
+    <div id="join" class="cta fade-in">
+      <h2>Hãy bắt đầu ngay hôm nay</h2>
+      <p>Mỗi hành động nhỏ đều góp phần tạo nên sự thay đổi lớn 🌍</p>
+      <a href="#" onclick="alert('Cảm ơn bạn đã quan tâm đến môi trường!')">
+        Tôi sẵn sàng hành động
+      </a>
+    </div>
+
+    <footer>© 2026 Green Future. Vì một Trái Đất bền vững.</footer>
+
+    <div class="cursor"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
